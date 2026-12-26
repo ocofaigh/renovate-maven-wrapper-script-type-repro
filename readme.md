@@ -1,6 +1,6 @@
 # Minimal reproduction: `maven-wrapper` runs `./mvnw wrapper:wrapper -Dtype=script` for the `mvnw` package file
 
-Renovate Discussion: _link added once the discussion is created_
+Renovate Discussion: https://github.com/renovatebot/renovate/discussions/49266
 
 ## Current behavior
 
